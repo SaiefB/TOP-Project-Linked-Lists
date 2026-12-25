@@ -1,4 +1,6 @@
 import "./styles.css";
 
-const unusedVariable =
-  "This variable is not used anywhere in the code - for ESLint Validation";
+function sum(a, b) {
+  return a + b;
+}
+module.exports = sum;
